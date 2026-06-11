@@ -1,0 +1,462 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\HRMS\\backend\\HRMS.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\hrms.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:hrms.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\repositories\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:repositories\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\dtos\\skilldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:dtos\\skilldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\extensions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:extensions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\repositories\\projectdetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:repositories\\projectdetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\repositories\\skillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:repositories\\skillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\repositories\\iprojectdetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:repositories\\iprojectdetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\repositories\\iskillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:repositories\\iskillrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\models\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:models\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\models\\projectdetailsskill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:models\\projectdetailsskill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\models\\projectdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:models\\projectdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\controllers\\skillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:controllers\\skillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:controllers\\clientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\dtos\\projectdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:dtos\\projectdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\data\\hrmsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:data\\hrmsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|c:\\hrms\\backend\\hrms.api\\repositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C2A76D-B1F6-6377-2587-B29E1B6A4C67}|HRMS.Api.csproj|solutionrelative:repositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:21:11.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Data\\DbInitializer.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "Data\\DbInitializer.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:08:24.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientRepository.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\ClientRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ClientRepository.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\ClientRepository.cs",
+              "RelativeToolTip": "Repositories\\ClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:06:02.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAwGwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:45:27.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClientDto.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\DTOs\\ClientDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ClientDto.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\DTOs\\ClientDto.cs",
+              "RelativeToolTip": "DTOs\\ClientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:07:00.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IClientRepository.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\IClientRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IClientRepository.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\IClientRepository.cs",
+              "RelativeToolTip": "Repositories\\IClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:05:53.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HRMS.Api",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\HRMS.Api.csproj",
+              "RelativeDocumentMoniker": "HRMS.Api.csproj",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\HRMS.Api.csproj",
+              "RelativeToolTip": "HRMS.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-11T09:44:53.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SkillDto.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\DTOs\\SkillDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\SkillDto.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\DTOs\\SkillDto.cs",
+              "RelativeToolTip": "DTOs\\SkillDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:07:07.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServiceCollectionExtensions.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Extensions\\ServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "Extensions\\ServiceCollectionExtensions.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Extensions\\ServiceCollectionExtensions.cs",
+              "RelativeToolTip": "Extensions\\ServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAgwAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:54:48.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProjectDetailsRepository.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\ProjectDetailsRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ProjectDetailsRepository.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\ProjectDetailsRepository.cs",
+              "RelativeToolTip": "Repositories\\ProjectDetailsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:06:40.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SkillRepository.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\SkillRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\SkillRepository.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\SkillRepository.cs",
+              "RelativeToolTip": "Repositories\\SkillRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:06:20.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProjectDetailsRepository.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\IProjectDetailsRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IProjectDetailsRepository.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\IProjectDetailsRepository.cs",
+              "RelativeToolTip": "Repositories\\IProjectDetailsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:06:29.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ISkillRepository.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\ISkillRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ISkillRepository.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\ISkillRepository.cs",
+              "RelativeToolTip": "Repositories\\ISkillRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:06:10.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Location.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Models\\Location.cs",
+              "RelativeDocumentMoniker": "Models\\Location.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Models\\Location.cs",
+              "RelativeToolTip": "Models\\Location.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:56:44.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProjectDetailsSkill.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Models\\ProjectDetailsSkill.cs",
+              "RelativeDocumentMoniker": "Models\\ProjectDetailsSkill.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Models\\ProjectDetailsSkill.cs",
+              "RelativeToolTip": "Models\\ProjectDetailsSkill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:56:58.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProjectDetails.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Models\\ProjectDetails.cs",
+              "RelativeDocumentMoniker": "Models\\ProjectDetails.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Models\\ProjectDetails.cs",
+              "RelativeToolTip": "Models\\ProjectDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:56:51.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Skill.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Models\\Skill.cs",
+              "RelativeDocumentMoniker": "Models\\Skill.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Models\\Skill.cs",
+              "RelativeToolTip": "Models\\Skill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:56:38.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "Models\\Client.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Models\\Client.cs",
+              "RelativeToolTip": "Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:56:31.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProjectsController.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:08:05.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SkillsController.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Controllers\\SkillsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SkillsController.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Controllers\\SkillsController.cs",
+              "RelativeToolTip": "Controllers\\SkillsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:07:45.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ClientsController.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Controllers\\ClientsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClientsController.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Controllers\\ClientsController.cs",
+              "RelativeToolTip": "Controllers\\ClientsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:07:30.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProjectDetailsDto.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\DTOs\\ProjectDetailsDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ProjectDetailsDto.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\DTOs\\ProjectDetailsDto.cs",
+              "RelativeToolTip": "DTOs\\ProjectDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:07:15.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HrmsDbContext.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Data\\HrmsDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\HrmsDbContext.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Data\\HrmsDbContext.cs",
+              "RelativeToolTip": "Data\\HrmsDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:51:26.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Repositories\\UnitOfWork.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\UnitOfWork.cs",
+              "RelativeToolTip": "Repositories\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:22:50.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "Services\\EmployeeService.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "Services\\EmployeeService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T05:36:21.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Repositories\\IUnitOfWork.cs",
+              "ToolTip": "C:\\HRMS\\backend\\HRMS.Api\\Repositories\\IUnitOfWork.cs",
+              "RelativeToolTip": "Repositories\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:22:46.16Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

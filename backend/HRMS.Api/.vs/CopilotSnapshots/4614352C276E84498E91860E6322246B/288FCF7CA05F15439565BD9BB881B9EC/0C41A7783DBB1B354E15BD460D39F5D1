@@ -1,0 +1,69 @@
+﻿using HRMS.Api.Models;
+
+namespace HRMS.Api.Data
+{
+    public static class DbInitializer
+    {
+        public static async Task SeedAsync(HrmsDbContext context)
+        {
+            if (!context.Roles.Any())
+            {
+                context.Roles.AddRange(
+                    new Role { Name = "Super Admin", Description = "Full access to all modules." },
+                    new Role { Name = "HR Admin", Description = "Manage HR workflows and employee data." },
+                    new Role { Name = "Employee", Description = "Regular employee user." }
+                );
+            }
+
+            if (!context.Users.Any())
+            {
+                context.Users.AddRange(
+                    new User
+                    {
+                        Name = "Super Admin",
+                        Email = "neha.nayakawadi@newvision-software.com",
+                        PasswordHash = "Admin@123",
+                        Role = "Super Admin",
+                        IsActive = true,
+                    },
+                    new User
+                    {
+                        Name = "HR Manager",
+                        Email = "hr.manager@company.com",
+                        PasswordHash = "HrManager@123",
+                        Role = "HR Manager",
+                        IsActive = true,
+                    }
+                );
+            }
+
+            if (!context.Employees.Any())
+            {
+                context.Employees.AddRange(
+                    new Employee
+                    {
+                        FirstName = "Seema",
+                        LastName = "Karandikar",
+                        Email = "seema.karandikar@company.com",
+                        Department = "HR",
+                        Designation = "HR Manager",
+                        Status = "Active",
+                        DateOfJoining = DateTime.UtcNow.AddYears(-2),
+                    },
+                    new Employee
+                    {
+                        FirstName = "Ankit",
+                        LastName = "Vishwakarma",
+                        Email = "ankit.vishwakarma@company.com",
+                        Department = "Engineering",
+                        Designation = "Software Engineer",
+                        Status = "Active",
+                        DateOfJoining = DateTime.UtcNow.AddYears(-1),
+                    }
+                );
+            }
+
+            await context.SaveChangesAsync();
+        }
+    }
+}
